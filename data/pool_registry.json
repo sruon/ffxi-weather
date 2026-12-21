@@ -1,0 +1,2800 @@
+[
+  {
+    "pool_id": "base_01",
+    "region_index": 0,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      0,
+      14656
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 100,
+        "name": "West Ronfaure"
+      },
+      {
+        "id": 101,
+        "name": "East Ronfaure"
+      },
+      {
+        "id": 139,
+        "name": "Horlais Peak"
+      },
+      {
+        "id": 140,
+        "name": "Ghelsba Outpost"
+      },
+      {
+        "id": 141,
+        "name": "Fort Ghelsba"
+      },
+      {
+        "id": 142,
+        "name": "Yughott Grotto"
+      },
+      {
+        "id": 167,
+        "name": "Bostaunieux Oubliette"
+      },
+      {
+        "id": 190,
+        "name": "King Ranperre's Tomb"
+      },
+      {
+        "id": 227,
+        "name": "Ship bound for Selbina (Pirates)"
+      },
+      {
+        "id": 228,
+        "name": "Ship bound for Mhaura (Pirates)"
+      },
+      {
+        "id": 230,
+        "name": "Southern San d'Oria"
+      },
+      {
+        "id": 231,
+        "name": "Northern San d'Oria"
+      },
+      {
+        "id": 232,
+        "name": "Port San d'Oria"
+      },
+      {
+        "id": 233,
+        "name": "Chateau d'Oraguille"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_02",
+    "region_index": 1,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      14657,
+      30340
+    ],
+    "initial_weather": "none",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "wind"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 102,
+        "name": "La Theine Plateau"
+      },
+      {
+        "id": 193,
+        "name": "Ordelle's Caves"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_03",
+    "region_index": 3,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "24x24",
+    "rolls": [
+      30341,
+      53848
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 1,
+        "name": "Phanauet Channel"
+      },
+      {
+        "id": 2,
+        "name": "Carpenters' Landing"
+      },
+      {
+        "id": 104,
+        "name": "Jugner Forest"
+      },
+      {
+        "id": 149,
+        "name": "Davoi"
+      },
+      {
+        "id": 150,
+        "name": "Monastic Cavern"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_04",
+    "region_index": 4,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "36x24",
+    "rolls": [
+      53849,
+      72078
+    ],
+    "initial_weather": "fog",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "dust_storm",
+      "snow"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 105,
+        "name": "Batallia Downs"
+      },
+      {
+        "id": 195,
+        "name": "The Eldieme Necropolis"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_05",
+    "region_index": 5,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "24x24",
+    "rolls": [
+      72079,
+      88553
+    ],
+    "initial_weather": "fog",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 106,
+        "name": "North Gustaberg"
+      },
+      {
+        "id": 107,
+        "name": "South Gustaberg"
+      },
+      {
+        "id": 143,
+        "name": "Palborough Mines"
+      },
+      {
+        "id": 144,
+        "name": "Waughroon Shrine"
+      },
+      {
+        "id": 172,
+        "name": "Zeruhn Mines"
+      },
+      {
+        "id": 191,
+        "name": "Dangruf Wadi"
+      },
+      {
+        "id": 234,
+        "name": "Bastok Mines"
+      },
+      {
+        "id": 235,
+        "name": "Bastok Markets"
+      },
+      {
+        "id": 236,
+        "name": "Port Bastok"
+      },
+      {
+        "id": 237,
+        "name": "Metalworks"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_06",
+    "region_index": 6,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "24x24",
+    "rolls": [
+      88554,
+      108325
+    ],
+    "initial_weather": "thunder",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "dust_storm",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 11,
+        "name": "Oldton Movalpolos"
+      },
+      {
+        "id": 12,
+        "name": "Newton Movalpolos"
+      },
+      {
+        "id": 13,
+        "name": "Mine Shaft #2716"
+      },
+      {
+        "id": 108,
+        "name": "Konschtat Highlands"
+      },
+      {
+        "id": 196,
+        "name": "Gusgen Mines"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_07",
+    "region_index": 7,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "72x1",
+    "rolls": [
+      108326,
+      126619
+    ],
+    "initial_weather": "thunder",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 109,
+        "name": "Pashhow Marshlands"
+      },
+      {
+        "id": 147,
+        "name": "Beadeaux"
+      },
+      {
+        "id": 148,
+        "name": "Qulun Dome"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_08",
+    "region_index": 8,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      126620,
+      141550
+    ],
+    "initial_weather": "rain",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "hot_spell",
+      "rain"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 110,
+        "name": "Rolanberry Fields"
+      },
+      {
+        "id": 197,
+        "name": "Crawlers' Nest"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_09",
+    "region_index": 11,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      141551,
+      152494
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 3,
+        "name": "Manaclipper"
+      },
+      {
+        "id": 4,
+        "name": "Bibiki Bay"
+      },
+      {
+        "id": 115,
+        "name": "West Sarutabaruta"
+      },
+      {
+        "id": 116,
+        "name": "East Sarutabaruta"
+      },
+      {
+        "id": 145,
+        "name": "Giddeus"
+      },
+      {
+        "id": 146,
+        "name": "Balga's Dais"
+      },
+      {
+        "id": 169,
+        "name": "Toraimarai Canal"
+      },
+      {
+        "id": 170,
+        "name": "Full Moon Fountain"
+      },
+      {
+        "id": 192,
+        "name": "Inner Horutoto Ruins"
+      },
+      {
+        "id": 194,
+        "name": "Outer Horutoto Ruins"
+      },
+      {
+        "id": 238,
+        "name": "Windurst Waters"
+      },
+      {
+        "id": 239,
+        "name": "Windurst Walls"
+      },
+      {
+        "id": 240,
+        "name": "Port Windurst"
+      },
+      {
+        "id": 241,
+        "name": "Windurst Woods"
+      },
+      {
+        "id": 242,
+        "name": "Heavens Tower"
+      },
+      {
+        "id": 250,
+        "name": "Kazham"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_10",
+    "region_index": 12,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "24x1",
+    "rolls": [
+      152495,
+      169350
+    ],
+    "initial_weather": "dust_storm",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "dust_storm",
+      "wind"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 7,
+        "name": "Attohwa Chasm"
+      },
+      {
+        "id": 8,
+        "name": "Boneyard Gully"
+      },
+      {
+        "id": 117,
+        "name": "Tahrongi Canyon"
+      },
+      {
+        "id": 198,
+        "name": "Maze of Shakhrami"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_11",
+    "region_index": 14,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      169351,
+      185786
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "hot_spell",
+      "dust_storm"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 119,
+        "name": "Meriphataud Mountains"
+      },
+      {
+        "id": 151,
+        "name": "Castle Oztroja"
+      },
+      {
+        "id": 152,
+        "name": "Altar Room"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_12",
+    "region_index": 15,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "36x24",
+    "rolls": [
+      185787,
+      198948
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "dust_storm",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 120,
+        "name": "Sauromugue Champaign"
+      },
+      {
+        "id": 200,
+        "name": "Garlaige Citadel"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_13",
+    "region_index": 2,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      198949,
+      211753
+    ],
+    "initial_weather": "none",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "hot_spell",
+      "dust_storm"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 103,
+        "name": "Valkurm Dunes"
+      },
+      {
+        "id": 212,
+        "name": "Gustav Tunnel"
+      },
+      {
+        "id": 248,
+        "name": "Selbina"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_14",
+    "region_index": 9,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      211754,
+      222250
+    ],
+    "initial_weather": "gloom",
+    "weathers": [
+      "fog",
+      "snow",
+      "blizzards",
+      "gloom"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 9,
+        "name": "Pso'Xja"
+      },
+      {
+        "id": 10,
+        "name": "The Shrouded Maw"
+      },
+      {
+        "id": 111,
+        "name": "Beaucedine Glacier"
+      },
+      {
+        "id": 166,
+        "name": "Ranguemont Pass"
+      },
+      {
+        "id": 204,
+        "name": "Fei'Yin"
+      },
+      {
+        "id": 206,
+        "name": "Qu'Bia Arena"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_15",
+    "region_index": 10,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      222251,
+      233917
+    ],
+    "initial_weather": "snow",
+    "weathers": [
+      "clouds",
+      "fog",
+      "snow",
+      "gloom",
+      "darkness"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 112,
+        "name": "Xarcabard"
+      },
+      {
+        "id": 161,
+        "name": "Castle Zvahl Baileys"
+      },
+      {
+        "id": 162,
+        "name": "Castle Zvahl Keep"
+      },
+      {
+        "id": 165,
+        "name": "Throne Room"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_16",
+    "region_index": 13,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      233918,
+      248581
+    ],
+    "initial_weather": "rain",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "wind"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 118,
+        "name": "Buburimu Peninsula"
+      },
+      {
+        "id": 213,
+        "name": "Labyrinth of Onzozo"
+      },
+      {
+        "id": 249,
+        "name": "Mhaura"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_17",
+    "region_index": 18,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      248582,
+      261643
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 173,
+        "name": "Korroloka Tunnel"
+      },
+      {
+        "id": 176,
+        "name": "Sea Serpent Grotto"
+      },
+      {
+        "id": 220,
+        "name": "Ship bound for Selbina"
+      },
+      {
+        "id": 221,
+        "name": "Ship bound for Mhaura"
+      },
+      {
+        "id": 252,
+        "name": "Norg"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_18",
+    "region_index": 17,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "1x1",
+    "rolls": [
+      261644,
+      296340
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "sunshine"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 15,
+        "name": "Abyssea - Konschtat"
+      },
+      {
+        "id": 43,
+        "name": "Diorama Abdhaljs-Ghelsba"
+      },
+      {
+        "id": 44,
+        "name": "Abdhaljs Isle-Purgonorgo"
+      },
+      {
+        "id": 45,
+        "name": "Abyssea - Tahrongi"
+      },
+      {
+        "id": 131,
+        "name": "Mordion Gaol"
+      },
+      {
+        "id": 132,
+        "name": "Abyssea - La Theine"
+      },
+      {
+        "id": 183,
+        "name": "Maquette Abdhaljs-LegionA"
+      },
+      {
+        "id": 215,
+        "name": "Abyssea - Attohwa"
+      },
+      {
+        "id": 216,
+        "name": "Abyssea - Misareaux"
+      },
+      {
+        "id": 217,
+        "name": "Abyssea - Vunkerl"
+      },
+      {
+        "id": 218,
+        "name": "Abyssea - Altepa"
+      },
+      {
+        "id": 222,
+        "name": "Provenance"
+      },
+      {
+        "id": 223,
+        "name": "San d'Oria-Jeuno Airship"
+      },
+      {
+        "id": 224,
+        "name": "Bastok-Jeuno Airship"
+      },
+      {
+        "id": 225,
+        "name": "Windurst-Jeuno Airship"
+      },
+      {
+        "id": 226,
+        "name": "Kazham-Jeuno Airship"
+      },
+      {
+        "id": 253,
+        "name": "Abyssea - Uleguerand"
+      },
+      {
+        "id": 254,
+        "name": "Abyssea - Grauberg"
+      },
+      {
+        "id": 255,
+        "name": "Abyssea - Empyreal Paradox"
+      },
+      {
+        "id": 281,
+        "name": "Leafallia"
+      },
+      {
+        "id": 282,
+        "name": "Mount Kamihr"
+      },
+      {
+        "id": 285,
+        "name": "Feretory"
+      },
+      {
+        "id": 287,
+        "name": "Maquette Abdhaljs-LegionB"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_19",
+    "region_index": 19,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "12x24",
+    "rolls": [
+      296341,
+      309310
+    ],
+    "initial_weather": "fog",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 243,
+        "name": "Ru'Lude Gardens"
+      },
+      {
+        "id": 244,
+        "name": "Upper Jeuno"
+      },
+      {
+        "id": 245,
+        "name": "Lower Jeuno"
+      },
+      {
+        "id": 246,
+        "name": "Port Jeuno"
+      }
+    ]
+  },
+  {
+    "pool_id": "base_20",
+    "region_index": 16,
+    "era": "base",
+    "expansion": "Base Game (2002)",
+    "grid_shape": "24x24",
+    "rolls": [
+      309311,
+      327124
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "thunder",
+      "auroras",
+      "stellar_glare"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 126,
+        "name": "Qufim Island"
+      },
+      {
+        "id": 127,
+        "name": "Behemoth's Dominion"
+      },
+      {
+        "id": 157,
+        "name": "Middle Delkfutt's Tower"
+      },
+      {
+        "id": 158,
+        "name": "Upper Delkfutt's Tower"
+      },
+      {
+        "id": 179,
+        "name": "Stellar Fulcrum"
+      },
+      {
+        "id": 184,
+        "name": "Lower Delkfutt's Tower"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_01",
+    "region_index": 26,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "1x1",
+    "rolls": [
+      0,
+      34748
+    ],
+    "initial_weather": "gales",
+    "weathers": [
+      "gales"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 201,
+        "name": "Cloister of Gales"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_02",
+    "region_index": 25,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "1x1",
+    "rolls": [
+      34749,
+      69516
+    ],
+    "initial_weather": "darkness",
+    "weathers": [
+      "darkness"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 38,
+        "name": "Apollyon"
+      },
+      {
+        "id": 39,
+        "name": "Dynamis - Valkurm"
+      },
+      {
+        "id": 40,
+        "name": "Dynamis - Buburimu"
+      },
+      {
+        "id": 41,
+        "name": "Dynamis - Qufim"
+      },
+      {
+        "id": 42,
+        "name": "Dynamis - Tavnazia"
+      },
+      {
+        "id": 60,
+        "name": "The Ashu Talif"
+      },
+      {
+        "id": 78,
+        "name": "Hazhalm Testing Grounds"
+      },
+      {
+        "id": 134,
+        "name": "Dynamis - Beaucedine"
+      },
+      {
+        "id": 135,
+        "name": "Dynamis - Xarcabard"
+      },
+      {
+        "id": 182,
+        "name": "Walk of Echoes"
+      },
+      {
+        "id": 185,
+        "name": "Dynamis - San d'Oria"
+      },
+      {
+        "id": 186,
+        "name": "Dynamis - Bastok"
+      },
+      {
+        "id": 187,
+        "name": "Dynamis - Windurst"
+      },
+      {
+        "id": 188,
+        "name": "Dynamis - Jeuno"
+      },
+      {
+        "id": 279,
+        "name": "Walk of Echoes [P2]"
+      },
+      {
+        "id": 294,
+        "name": "Dynamis - San d'Oria [D]"
+      },
+      {
+        "id": 295,
+        "name": "Dynamis - Bastok [D]"
+      },
+      {
+        "id": 296,
+        "name": "Dynamis - Windurst [D]"
+      },
+      {
+        "id": 297,
+        "name": "Dynamis - Jeuno [D]"
+      },
+      {
+        "id": 298,
+        "name": "Walk of Echoes [P1]"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_03",
+    "region_index": 27,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "1x1",
+    "rolls": [
+      69517,
+      104241
+    ],
+    "initial_weather": "thunderstorms",
+    "weathers": [
+      "thunderstorms"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 202,
+        "name": "Cloister of Storms"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_04",
+    "region_index": 28,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "1x1",
+    "rolls": [
+      104242,
+      139053
+    ],
+    "initial_weather": "blizzards",
+    "weathers": [
+      "blizzards"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 203,
+        "name": "Cloister of Frost"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_05",
+    "region_index": 29,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "1x1",
+    "rolls": [
+      139054,
+      173826
+    ],
+    "initial_weather": "heat_wave",
+    "weathers": [
+      "heat_wave"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 207,
+        "name": "Cloister of Flames"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_06",
+    "region_index": 30,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "1x1",
+    "rolls": [
+      173827,
+      208554
+    ],
+    "initial_weather": "sand_storm",
+    "weathers": [
+      "sand_storm"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 209,
+        "name": "Cloister of Tremors"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_07",
+    "region_index": 31,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "1x1",
+    "rolls": [
+      208555,
+      243352
+    ],
+    "initial_weather": "squall",
+    "weathers": [
+      "squall"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 72,
+        "name": "Alzadaal Undersea Ruins"
+      },
+      {
+        "id": 211,
+        "name": "Cloister of Tides"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_08",
+    "region_index": 20,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "12x24",
+    "rolls": [
+      317344,
+      331734
+    ],
+    "initial_weather": "none",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "hot_spell",
+      "wind",
+      "gales"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 113,
+        "name": "Cape Teriggan"
+      },
+      {
+        "id": 128,
+        "name": "Valley of Sorrows"
+      },
+      {
+        "id": 174,
+        "name": "Kuftal Tunnel"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_09",
+    "region_index": 21,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "12x24",
+    "rolls": [
+      331735,
+      342252
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "hot_spell",
+      "heat_wave",
+      "dust_storm",
+      "sand_storm"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 114,
+        "name": "Eastern Altepa Desert"
+      },
+      {
+        "id": 125,
+        "name": "Western Altepa Desert"
+      },
+      {
+        "id": 168,
+        "name": "Chamber of Oracles"
+      },
+      {
+        "id": 208,
+        "name": "Quicksand Caves"
+      },
+      {
+        "id": 247,
+        "name": "Rabao"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_10",
+    "region_index": 22,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "72x1",
+    "rolls": [
+      344283,
+      359220
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder",
+      "thunderstorms"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 121,
+        "name": "The Sanctuary of Zi'Tah"
+      },
+      {
+        "id": 122,
+        "name": "Ro'Maeve"
+      },
+      {
+        "id": 153,
+        "name": "The Boyahda Tree"
+      },
+      {
+        "id": 154,
+        "name": "Dragon's Aery"
+      },
+      {
+        "id": 251,
+        "name": "Hall of the Gods"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_11",
+    "region_index": 23,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "24x24",
+    "rolls": [
+      359221,
+      372236
+    ],
+    "initial_weather": "rain",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "hot_spell",
+      "heat_wave",
+      "rain",
+      "squall"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 123,
+        "name": "Yuhtunga Jungle"
+      },
+      {
+        "id": 124,
+        "name": "Yhoator Jungle"
+      },
+      {
+        "id": 159,
+        "name": "Temple of Uggalepih"
+      },
+      {
+        "id": 160,
+        "name": "Den of Rancor"
+      },
+      {
+        "id": 163,
+        "name": "Sacrificial Chamber"
+      },
+      {
+        "id": 205,
+        "name": "Ifrit's Cauldron"
+      }
+    ]
+  },
+  {
+    "pool_id": "zilart_12",
+    "region_index": 24,
+    "era": "zilart",
+    "expansion": "Rise of the Zilart (2003)",
+    "grid_shape": "36x24",
+    "rolls": [
+      372237,
+      380888
+    ],
+    "initial_weather": "auroras",
+    "weathers": [
+      "none",
+      "wind",
+      "auroras"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 130,
+        "name": "Ru'Aun Gardens"
+      },
+      {
+        "id": 177,
+        "name": "Ve'Lugannon Palace"
+      },
+      {
+        "id": 178,
+        "name": "The Shrine of Ru'Avitau"
+      },
+      {
+        "id": 180,
+        "name": "La'Loff Amphitheater"
+      },
+      {
+        "id": 181,
+        "name": "The Celestial Nexus"
+      }
+    ]
+  },
+  {
+    "pool_id": "cop_01",
+    "region_index": 32,
+    "era": "cop",
+    "expansion": "Chains of Promathia (2004)",
+    "grid_shape": "36x24",
+    "rolls": [
+      0,
+      17497
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "snow",
+      "blizzards"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 5,
+        "name": "Uleguerand Range"
+      }
+    ]
+  },
+  {
+    "pool_id": "cop_02",
+    "region_index": 35,
+    "era": "cop",
+    "expansion": "Chains of Promathia (2004)",
+    "grid_shape": "1x1",
+    "rolls": [
+      17498,
+      52295
+    ],
+    "initial_weather": "fog",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 16,
+        "name": "Promyvion - Holla"
+      },
+      {
+        "id": 17,
+        "name": "Spire of Holla"
+      },
+      {
+        "id": 18,
+        "name": "Promyvion - Dem"
+      },
+      {
+        "id": 19,
+        "name": "Spire of Dem"
+      },
+      {
+        "id": 20,
+        "name": "Promyvion - Mea"
+      },
+      {
+        "id": 21,
+        "name": "Spire of Mea"
+      },
+      {
+        "id": 22,
+        "name": "Promyvion - Vahzl"
+      },
+      {
+        "id": 23,
+        "name": "Spire of Vahzl"
+      }
+    ]
+  },
+  {
+    "pool_id": "cop_03",
+    "region_index": 36,
+    "era": "cop",
+    "expansion": "Chains of Promathia (2004)",
+    "grid_shape": "12x24",
+    "rolls": [
+      52296,
+      71322
+    ],
+    "initial_weather": "gloom",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog",
+      "wind",
+      "thunder",
+      "gloom"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 24,
+        "name": "Lufaise Meadows"
+      },
+      {
+        "id": 25,
+        "name": "Misareaux Coast"
+      },
+      {
+        "id": 26,
+        "name": "Tavnazian Safehold"
+      },
+      {
+        "id": 27,
+        "name": "Phomiuna Aqueducts"
+      },
+      {
+        "id": 28,
+        "name": "Sacrarium"
+      },
+      {
+        "id": 32,
+        "name": "Sealion's Den"
+      }
+    ]
+  },
+  {
+    "pool_id": "cop_04",
+    "region_index": 37,
+    "era": "cop",
+    "expansion": "Chains of Promathia (2004)",
+    "grid_shape": "36x24",
+    "rolls": [
+      71296,
+      87316
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "gales",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 29,
+        "name": "Riverne - Site #B01"
+      },
+      {
+        "id": 30,
+        "name": "Riverne - Site #A01"
+      },
+      {
+        "id": 31,
+        "name": "Monarch Linn"
+      }
+    ]
+  },
+  {
+    "pool_id": "cop_05",
+    "region_index": 38,
+    "era": "cop",
+    "expansion": "Chains of Promathia (2004)",
+    "grid_shape": "1x1",
+    "rolls": [
+      87317,
+      102094
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 33,
+        "name": "Al'Taieu"
+      },
+      {
+        "id": 34,
+        "name": "Grand Palace of Hu'Xzoi"
+      },
+      {
+        "id": 35,
+        "name": "The Garden of Ru'Hmet"
+      },
+      {
+        "id": 36,
+        "name": "Empyreal Paradox"
+      }
+    ]
+  },
+  {
+    "pool_id": "cop_06",
+    "region_index": 39,
+    "era": "cop",
+    "expansion": "Chains of Promathia (2004)",
+    "grid_shape": "1x1",
+    "rolls": [
+      102095,
+      136914
+    ],
+    "initial_weather": "stellar_glare",
+    "weathers": [
+      "stellar_glare"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 37,
+        "name": "Temenos"
+      }
+    ]
+  },
+  {
+    "pool_id": "cop_07",
+    "region_index": 34,
+    "era": "cop",
+    "expansion": "Chains of Promathia (2004)",
+    "grid_shape": "1x1",
+    "rolls": [
+      136915,
+      171682
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "sunshine"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 14,
+        "name": "Hall of Transference"
+      }
+    ]
+  },
+  {
+    "pool_id": "cop_08",
+    "region_index": 33,
+    "era": "cop",
+    "expansion": "Chains of Promathia (2004)",
+    "grid_shape": "24x1",
+    "rolls": [
+      171683,
+      186563
+    ],
+    "initial_weather": "none",
+    "weathers": [
+      "none",
+      "sunshine"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 6,
+        "name": "Bearclaw Pinnacle"
+      }
+    ]
+  },
+  {
+    "pool_id": "toau_01",
+    "region_index": 40,
+    "era": "toau",
+    "expansion": "Treasures of Aht Urhgan (2006)",
+    "grid_shape": "72x24",
+    "rolls": [
+      0,
+      10876
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 46,
+        "name": "Open sea route to Al Zahbi"
+      },
+      {
+        "id": 47,
+        "name": "Open sea route to Mhaura"
+      }
+    ]
+  },
+  {
+    "pool_id": "toau_02",
+    "region_index": 41,
+    "era": "toau",
+    "expansion": "Treasures of Aht Urhgan (2006)",
+    "grid_shape": "12x24",
+    "rolls": [
+      10877,
+      20736
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog",
+      "wind"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 48,
+        "name": "Al Zahbi"
+      },
+      {
+        "id": 50,
+        "name": "Aht Urhgan Whitegate"
+      },
+      {
+        "id": 51,
+        "name": "Wajaom Woodlands"
+      },
+      {
+        "id": 52,
+        "name": "Bhaflau Thickets"
+      },
+      {
+        "id": 65,
+        "name": "Mamook"
+      },
+      {
+        "id": 66,
+        "name": "Mamool Ja Training Grounds"
+      },
+      {
+        "id": 67,
+        "name": "Jade Sepulcher"
+      },
+      {
+        "id": 68,
+        "name": "Aydeewa Subterrane"
+      },
+      {
+        "id": 71,
+        "name": "The Colosseum"
+      },
+      {
+        "id": 75,
+        "name": "Bhaflau Remnants"
+      }
+    ]
+  },
+  {
+    "pool_id": "toau_03",
+    "region_index": 45,
+    "era": "toau",
+    "expansion": "Treasures of Aht Urhgan (2006)",
+    "grid_shape": "72x24",
+    "rolls": [
+      20737,
+      30400
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog",
+      "wind",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 58,
+        "name": "Silver Sea route to Nashmau"
+      },
+      {
+        "id": 59,
+        "name": "Silver Sea route to Al Zahbi"
+      }
+    ]
+  },
+  {
+    "pool_id": "toau_04",
+    "region_index": 48,
+    "era": "toau",
+    "expansion": "Treasures of Aht Urhgan (2006)",
+    "grid_shape": "1x1",
+    "rolls": [
+      30401,
+      65178
+    ],
+    "initial_weather": "auroras",
+    "weathers": [
+      "auroras"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 77,
+        "name": "Nyzul Isle"
+      }
+    ]
+  },
+  {
+    "pool_id": "toau_05",
+    "region_index": 42,
+    "era": "toau",
+    "expansion": "Treasures of Aht Urhgan (2006)",
+    "grid_shape": "1x1",
+    "rolls": [
+      65179,
+      74945
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 53,
+        "name": "Nashmau"
+      }
+    ]
+  },
+  {
+    "pool_id": "toau_06",
+    "region_index": 44,
+    "era": "toau",
+    "expansion": "Treasures of Aht Urhgan (2006)",
+    "grid_shape": "12x24",
+    "rolls": [
+      74946,
+      85779
+    ],
+    "initial_weather": "rain",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder",
+      "gloom"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 56,
+        "name": "Periqia"
+      },
+      {
+        "id": 69,
+        "name": "Leujaoam Sanctum"
+      },
+      {
+        "id": 74,
+        "name": "Arrapago Remnants"
+      },
+      {
+        "id": 76,
+        "name": "Silver Sea Remnants"
+      },
+      {
+        "id": 79,
+        "name": "Caedarva Mire"
+      }
+    ]
+  },
+  {
+    "pool_id": "toau_07",
+    "region_index": 43,
+    "era": "toau",
+    "expansion": "Treasures of Aht Urhgan (2006)",
+    "grid_shape": "24x24",
+    "rolls": [
+      85780,
+      94443
+    ],
+    "initial_weather": "snow",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog",
+      "snow",
+      "gloom"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 54,
+        "name": "Arrapago Reef"
+      },
+      {
+        "id": 55,
+        "name": "Ilrusi Atoll"
+      },
+      {
+        "id": 57,
+        "name": "Talacca Cove"
+      }
+    ]
+  },
+  {
+    "pool_id": "toau_08",
+    "region_index": 46,
+    "era": "toau",
+    "expansion": "Treasures of Aht Urhgan (2006)",
+    "grid_shape": "12x24",
+    "rolls": [
+      94444,
+      107028
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog",
+      "hot_spell",
+      "dust_storm"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 61,
+        "name": "Mount Zhayolm"
+      },
+      {
+        "id": 62,
+        "name": "Halvung"
+      },
+      {
+        "id": 63,
+        "name": "Lebros Cavern"
+      },
+      {
+        "id": 64,
+        "name": "Navukgo Execution Chamber"
+      },
+      {
+        "id": 73,
+        "name": "Zhayolm Remnants"
+      }
+    ]
+  },
+  {
+    "pool_id": "toau_09",
+    "region_index": 47,
+    "era": "toau",
+    "expansion": "Treasures of Aht Urhgan (2006)",
+    "grid_shape": "24x24",
+    "rolls": [
+      107029,
+      114511
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "hot_spell",
+      "rain",
+      "wind"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 70,
+        "name": "Chocobo Circuit"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_01",
+    "region_index": 49,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "24x24",
+    "rolls": [
+      0,
+      13710
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 80,
+        "name": "Southern San d'Oria [S]"
+      },
+      {
+        "id": 81,
+        "name": "East Ronfaure [S]"
+      },
+      {
+        "id": 86,
+        "name": "Everbloom Hollow"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_02",
+    "region_index": 50,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "24x24",
+    "rolls": [
+      13711,
+      35035
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 82,
+        "name": "Jugner Forest [S]"
+      },
+      {
+        "id": 85,
+        "name": "La Vaule [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_03",
+    "region_index": 52,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "36x24",
+    "rolls": [
+      35036,
+      52582
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "dust_storm",
+      "snow"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 84,
+        "name": "Batallia Downs [S]"
+      },
+      {
+        "id": 175,
+        "name": "The Eldieme Necropolis [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_04",
+    "region_index": 53,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "36x24",
+    "rolls": [
+      52583,
+      69449
+    ],
+    "initial_weather": "fog",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 87,
+        "name": "Bastok Markets [S]"
+      },
+      {
+        "id": 88,
+        "name": "North Gustaberg [S]"
+      },
+      {
+        "id": 93,
+        "name": "Ruhotz Silvermines"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_05",
+    "region_index": 55,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "72x24",
+    "rolls": [
+      69450,
+      91063
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 90,
+        "name": "Pashhow Marshlands [S]"
+      },
+      {
+        "id": 92,
+        "name": "Beadeaux [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_06",
+    "region_index": 56,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "72x24",
+    "rolls": [
+      91064,
+      105147
+    ],
+    "initial_weather": "none",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "hot_spell",
+      "rain"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 91,
+        "name": "Rolanberry Fields [S]"
+      },
+      {
+        "id": 171,
+        "name": "Crawlers' Nest [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_07",
+    "region_index": 57,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "36x24",
+    "rolls": [
+      105148,
+      116233
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 94,
+        "name": "Windurst Waters [S]"
+      },
+      {
+        "id": 95,
+        "name": "West Sarutabaruta [S]"
+      },
+      {
+        "id": 129,
+        "name": "Ghoyu's Reverie"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_08",
+    "region_index": 59,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "36x24",
+    "rolls": [
+      116234,
+      131339
+    ],
+    "initial_weather": "none",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "hot_spell",
+      "dust_storm"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 97,
+        "name": "Meriphataud Mountains [S]"
+      },
+      {
+        "id": 99,
+        "name": "Castle Oztroja [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_09",
+    "region_index": 60,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "36x24",
+    "rolls": [
+      131340,
+      144308
+    ],
+    "initial_weather": "none",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "dust_storm",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 98,
+        "name": "Sauromugue Champaign [S]"
+      },
+      {
+        "id": 164,
+        "name": "Garlaige Citadel [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_10",
+    "region_index": 58,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "36x24",
+    "rolls": [
+      144309,
+      157367
+    ],
+    "initial_weather": "none",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "dust_storm",
+      "wind"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 96,
+        "name": "Fort Karugo-Narugo [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_11",
+    "region_index": 61,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "24x24",
+    "rolls": [
+      157368,
+      168340
+    ],
+    "initial_weather": "gloom",
+    "weathers": [
+      "fog",
+      "snow",
+      "blizzards",
+      "gloom"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 136,
+        "name": "Beaucedine Glacier [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_12",
+    "region_index": 62,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "12x24",
+    "rolls": [
+      168341,
+      180115
+    ],
+    "initial_weather": "gloom",
+    "weathers": [
+      "clouds",
+      "fog",
+      "snow",
+      "gloom",
+      "darkness"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 137,
+        "name": "Xarcabard [S]"
+      },
+      {
+        "id": 138,
+        "name": "Castle Zvahl Baileys [S]"
+      },
+      {
+        "id": 155,
+        "name": "Castle Zvahl Keep [S]"
+      },
+      {
+        "id": 156,
+        "name": "Throne Room [S]"
+      },
+      {
+        "id": 229,
+        "name": "Throne Room [V]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_13",
+    "region_index": 51,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "36x24",
+    "rolls": [
+      180116,
+      195246
+    ],
+    "initial_weather": "wind",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "wind",
+      "thunderstorms"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 83,
+        "name": "Vunkerl Inlet [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "wotg_14",
+    "region_index": 54,
+    "era": "wotg",
+    "expansion": "Wings of the Goddess (2007)",
+    "grid_shape": "36x24",
+    "rolls": [
+      195247,
+      213290
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "wind",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 89,
+        "name": "Grauberg [S]"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_01",
+    "region_index": 63,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "24x24",
+    "rolls": [
+      0,
+      23714
+    ],
+    "initial_weather": "none",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 256,
+        "name": "Western Adoulin"
+      },
+      {
+        "id": 257,
+        "name": "Eastern Adoulin"
+      },
+      {
+        "id": 258,
+        "name": "Rala Waterways"
+      },
+      {
+        "id": 259,
+        "name": "Rala Waterways [U]"
+      },
+      {
+        "id": 283,
+        "name": "Silver Knife"
+      },
+      {
+        "id": 284,
+        "name": "Celennia Memorial Library"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_02",
+    "region_index": 64,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "36x24",
+    "rolls": [
+      23715,
+      45573
+    ],
+    "initial_weather": "wind",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "hot_spell",
+      "wind"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 260,
+        "name": "Yahse Hunting Grounds"
+      },
+      {
+        "id": 261,
+        "name": "Ceizak Battlegrounds"
+      },
+      {
+        "id": 269,
+        "name": "Moh Gates"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_03",
+    "region_index": 65,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "36x24",
+    "rolls": [
+      45574,
+      66258
+    ],
+    "initial_weather": "rain",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "squall"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 262,
+        "name": "Foret de Hennetiel"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_04",
+    "region_index": 66,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "36x24",
+    "rolls": [
+      66259,
+      85731
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog",
+      "dust_storm"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 263,
+        "name": "Yorcia Weald"
+      },
+      {
+        "id": 264,
+        "name": "Yorcia Weald [U]"
+      },
+      {
+        "id": 270,
+        "name": "Cirdas Caverns"
+      },
+      {
+        "id": 271,
+        "name": "Cirdas Caverns [U]"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_05",
+    "region_index": 67,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "36x24",
+    "rolls": [
+      85732,
+      106914
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "snow"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 265,
+        "name": "Morimar Basalt Fields"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_06",
+    "region_index": 70,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "24x24",
+    "rolls": [
+      106915,
+      122430
+    ],
+    "initial_weather": "wind",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "rain",
+      "wind"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 268,
+        "name": "Sih Gates"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_07",
+    "region_index": 73,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "1x1",
+    "rolls": [
+      122431,
+      157227
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "sunshine"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 280,
+        "name": "Mog Garden"
+      },
+      {
+        "id": 288,
+        "name": "Escha - Zi'Tah"
+      },
+      {
+        "id": 289,
+        "name": "Escha - Ru'Aun"
+      },
+      {
+        "id": 290,
+        "name": "Desuetia - Empyreal Paradox"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_08",
+    "region_index": 68,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "24x24",
+    "rolls": [
+      157228,
+      173574
+    ],
+    "initial_weather": "thunder",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 266,
+        "name": "Marjami Ravine"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_09",
+    "region_index": 71,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "36x24",
+    "rolls": [
+      173575,
+      191591
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 272,
+        "name": "Dho Gates"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_10",
+    "region_index": 69,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "24x24",
+    "rolls": [
+      191592,
+      209188
+    ],
+    "initial_weather": "clouds",
+    "weathers": [
+      "sunshine",
+      "clouds",
+      "snow",
+      "blizzards"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 267,
+        "name": "Kamihr Drifts"
+      },
+      {
+        "id": 273,
+        "name": "Woh Gates"
+      }
+    ]
+  },
+  {
+    "pool_id": "adoulin_11",
+    "region_index": 72,
+    "era": "adoulin",
+    "expansion": "Seekers of Adoulin (2013)",
+    "grid_shape": "1x1",
+    "rolls": [
+      209189,
+      243980
+    ],
+    "initial_weather": "gloom",
+    "weathers": [
+      "gloom"
+    ],
+    "is_constant_single_weather": true,
+    "zones": [
+      {
+        "id": 133,
+        "name": "Outer Ra'Kaznar [U2]"
+      },
+      {
+        "id": 189,
+        "name": "Outer Ra'Kaznar [U3]"
+      },
+      {
+        "id": 274,
+        "name": "Outer Ra'Kaznar"
+      },
+      {
+        "id": 275,
+        "name": "Outer Ra'Kaznar [U1]"
+      },
+      {
+        "id": 276,
+        "name": "Ra'Kaznar Inner Court"
+      },
+      {
+        "id": 277,
+        "name": "Ra'Kaznar Turris"
+      }
+    ]
+  },
+  {
+    "pool_id": "rov_01",
+    "region_index": 75,
+    "era": "rov",
+    "expansion": "Rhapsodies of Vana'diel (2015)",
+    "grid_shape": "72x144",
+    "rolls": [
+      0,
+      182985
+    ],
+    "initial_weather": "rain",
+    "weathers": [
+      "hot_spell",
+      "rain",
+      "dust_storm",
+      "wind",
+      "snow",
+      "thunder",
+      "auroras",
+      "gloom"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 293,
+        "name": "Reisenjima Sanctorium"
+      }
+    ]
+  },
+  {
+    "pool_id": "rov_02",
+    "region_index": 74,
+    "era": "rov",
+    "expansion": "Rhapsodies of Vana'diel (2015)",
+    "grid_shape": "24x24",
+    "rolls": [
+      182986,
+      212471
+    ],
+    "initial_weather": "sunshine",
+    "weathers": [
+      "none",
+      "sunshine",
+      "clouds",
+      "fog",
+      "rain",
+      "thunder"
+    ],
+    "is_constant_single_weather": false,
+    "zones": [
+      {
+        "id": 291,
+        "name": "Reisenjima"
+      },
+      {
+        "id": 292,
+        "name": "Reisenjima Henge"
+      }
+    ]
+  }
+]
