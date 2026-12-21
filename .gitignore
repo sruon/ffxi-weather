@@ -1,0 +1,21 @@
+# Local provenance key (maps neutral corpus IDs s1..s8 to internal capture source names)
+provenance.local.json
+*.local.json
+
+# Refit solver staging workspace cache
+.refit_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

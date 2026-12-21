@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ffxi-weather"
+version = "0.1.0"
+description = "Deterministic retail Final Fantasy XI weather engine, 76-pool uint8 dataset, and 638k empirical roll corpus"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+refit = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "ortools>=9.8",
+]
+
+[tool.setuptools.packages.find]
+include = ["ffxi_weather*"]
